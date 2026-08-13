@@ -28,7 +28,7 @@ A interface visual é renderizada dinamicamente utilizando a **HTML5 Canvas API*
 ## 🛠️ Como Executar
 
 A aplicação é 100% Client-Side. Nenhuma instalação ou servidor complexo é necessário.
-1. Acesse o [Link do Projeto publicado no GitHub Pages] *(Nota: Lembre-se de colocar o seu link real aqui)*
+1. Acesse o [https://arthurgimenez1.github.io/supertri-appjam/] 
 2. Adicione produtos pelo campo de texto ou clique em uma das "Demonstrações Rápidas".
 3. Clique em "Traçar Rota no Mapa".
 
